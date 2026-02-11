@@ -6,7 +6,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 I’m currently studying for a **B.Sc. in Computer Science**.
-- 💻 I’m also a Full Stack developer by **Coding Academy**.
+- 💻 I’m also a Full Stack developer by **Coding Academy course**.
 - 💼 I’m actively looking for a **Student Position** in software development.
 - 🚀 I love learning new technologies and building scalable web applications.
 
