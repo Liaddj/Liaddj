@@ -1,12 +1,12 @@
-<h1 align="center">Hi there, I'm Liad Djaldetty 👋</h1>
-<h3 align="center">Full Stack Developer | Computer Science Student 🎓</h3>
+<h1 align="center">I'm Liad Djaldetty</h1>
+<h3 align="center">Full Stack Developer</h3>
 
 ---
 
 ### 👨‍💻 About Me
 
 - 🎓 I’m currently studying for a **B.Sc. in Computer Science**.
-- 💻 I’m also a Full Stack student at **Coding Academy**.
+- 💻 I’m also a Full Stack developer by **Coding Academy**.
 - 💼 I’m actively looking for a **Student Position** in software development.
 - 🚀 I love learning new technologies and building scalable web applications.
 
